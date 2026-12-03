@@ -20,7 +20,7 @@
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-hook-form": "^7.57.0",
-    "react-router-dom": "^7.6.1",
+    "react-router-dom": "^7.18.7",
     "tailwind-merge": "^3.3.1",
     "zod": "^3.25.23",
     "zustand": "^5.0.5"
